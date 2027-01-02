@@ -48,10 +48,10 @@ landscape:
               linkedin_url: https://www.linkedin.com/company/nvidia
           - item:
             name: The Walt Disney Studios
-            homepage_url: https://disney.com/
+            homepage_url: https://waltdisneystudios.com/
             logo: the_walt_disney_studios.svg
             description: (Disney) - Disney Parks Talent Casting is the Entertainment Casting group within Walt Disney Parks & Resorts. Many are surprised to learn that Disney is one of the largest live entertainment companies in the world. We produce thousands of special events around the world and entertain millions of Guests every year in our Theme Parks & Resorts. With such a huge scope of entertainment, there are countless ways to share your talent with our Disney Guests. From professional musical theater actors looking for their next adventure, to aspiring performers looking for a place to hone their talent and learn the business. We have a spot for just about everyone.
-            crunchbase: https://www.crunchbase.com/organization/walt-disney-internet-group
+            crunchbase: https://www.crunchbase.com/organization/walt-disney-studios
             twitter: https://twitter.com/Disney
             extra:
               linkedin_url: https://www.linkedin.com/company/disney-consumer-products-india
@@ -231,15 +231,6 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/hexagon-ab
           - item:
-            name: Hon Hai Precision Industry Co., Ltd.
-            homepage_url: https://foxconn.com/
-            logo: hon_hai_precision_industry_co_ltd.svg
-            description: Hon Hai Precision Industry Co., Ltd.,
-            crunchbase: https://www.crunchbase.com/organization/foxconn-technology-group
-            twitter: https://twitter.com/FoxconnSlave
-            extra:
-              linkedin_url: https://www.linkedin.com/company/hon-hai-precision
-          - item:
             name: Huawei Technologies Co., Ltd
             homepage_url: https://huawei.com/
             logo: huawei_technologies_co_ltd.svg
@@ -268,12 +259,6 @@ landscape:
             twitter: https://twitter.com/intel
             extra:
               linkedin_url: https://www.linkedin.com/company/intel-corporation
-          - item:
-            name: intrinsic
-            homepage_url: https://www.intrinsic.ai/
-            logo: intrinsic.svg
-            description: Intrinsic is developing an intelligent robotics platform aimed at simplifying the programming and utilization of robots, thereby enabling a broader range of businesses, entrepreneurs, and developers to harness the benefits of automation.
-            crunchbase: https://www.crunchbase.com/organization/intrinsic-97a0
           - item:
             name: Lightwheel Limited
             homepage_url: https://lightwheel.ai/
@@ -335,6 +320,11 @@ landscape:
             description: |-
               We are 30 people focused entirely on one problem.
               Building the data infrastructure for Physical AI — 3D production, simulation, physics, and ML, all under one roof.
+          - item:
+            name: PRODx
+            homepage_url: https://prodx.tech/
+            logo: prodx.svg
+            description: PRODx provides a network of highly qualified contract machining partners across the United States, specializing in meeting urgent production demands for machined parts and components for global OEM buyers.
           - item:
             name: PTC Inc.
             homepage_url: https://ptc.com/
@@ -437,15 +427,6 @@ landscape:
             twitter: https://twitter.com/Synopsys
             extra:
               linkedin_url: https://www.linkedin.com/company/synopsys
-          - item:
-            name: Tech Soft 3D Inc
-            homepage_url: https://techsoft3d.com/
-            logo: tech_soft_3d_inc.svg
-            description: Tech Soft 3D makes developer tools that you can rely on. Build for tomorrow, today.
-            crunchbase: https://www.crunchbase.com/organization/tech-soft-3d
-            twitter: https://twitter.com/TechSoft3D
-            extra:
-              linkedin_url: https://www.linkedin.com/company/tech-soft-3d
           - item:
             name: The Coca-Cola Company
             homepage_url: https://coca-colacompany.com/
